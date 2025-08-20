@@ -1,4 +1,4 @@
-# Sea Lion Academic Summarizer & Generator
+# Academic Summarizer & Generator
 
 A smart web application that combines AI-powered text summarization with a knowledge base generator. Think of it as your personal research assistant that can read articles, summarize them, and then answer questions based on what it learned.
 
